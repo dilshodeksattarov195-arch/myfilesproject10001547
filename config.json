@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "sessionuncrypt",
+        "uuid": 14764568,
+        "checksum": "hbdo3e"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
